@@ -1,6 +1,8 @@
 {
   "pack": {
-    "pack_format": 15,
-    "description": "${mod_name} resources"
+    "description": {
+      "text": "Passive Skill Tree Integrations resources"
+    },
+    "pack_format": 15
   }
 }
