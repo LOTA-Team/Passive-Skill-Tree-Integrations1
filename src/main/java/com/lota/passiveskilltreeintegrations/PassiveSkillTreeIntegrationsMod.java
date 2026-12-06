@@ -20,6 +20,7 @@ public class PassiveSkillTreeIntegrationsMod {
         EFSTEventListeners.REGISTRY.register(modEventBus);
         modEventBus.addListener(NetworkHandler::register);
         MinecraftForge.EVENT_BUS.register(new LotaCritEventHandler());
+        MinecraftForge.EVENT_BUS.register(new com.lota.passiveskilltreeintegrations.handler.GuideBindingEventHandler());
         LOGGER.info("Passive Skill Tree Integrations initialized");
     }
 }

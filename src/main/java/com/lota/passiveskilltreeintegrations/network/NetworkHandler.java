@@ -28,5 +28,21 @@ public final class NetworkHandler {
             SyncSkillGuidesMessage::handle,
             Optional.of(NetworkDirection.PLAY_TO_CLIENT)
         );
+        CHANNEL.registerMessage(
+            1,
+            BindSkillGuideMessage.class,
+            BindSkillGuideMessage::encode,
+            BindSkillGuideMessage::decode,
+            BindSkillGuideMessage::handle,
+            Optional.of(NetworkDirection.PLAY_TO_SERVER)
+        );
+        CHANNEL.registerMessage(
+            2,
+            SyncPlayerBindingsMessage.class,
+            SyncPlayerBindingsMessage::encode,
+            SyncPlayerBindingsMessage::decode,
+            SyncPlayerBindingsMessage::handle,
+            Optional.of(NetworkDirection.PLAY_TO_CLIENT)
+        );
     }
 }

@@ -6,7 +6,8 @@
   "mixins": [],
   "client": [
     "SkillButtonMixin",
-    "SkillTreeWidgetsMixin"
+    "SkillTreeWidgetsMixin",
+    "SkillTreeEditorScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 0

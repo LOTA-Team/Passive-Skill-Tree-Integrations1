@@ -6,5 +6,13 @@
   "event_listener.passive_skill_tree_integrations.epic_basic_attack": "When performing a basic attack, %s",
   "event_listener.passive_skill_tree_integrations.epic_critical_roll": "When rolling Epic Fight critical hit chance, %s",
   "event_listener.passive_skill_tree_integrations.epic_critical_hit": "When landing an Epic Fight critical hit, %s",
-  "tooltip.passive_skill_tree_integrations.skill_guide_hint": "Hold Shift to view guide"
+  "tooltip.passive_skill_tree_integrations.skill_guide_hint": "Hold Shift to view guide",
+  "gui.passive_skill_tree_integrations.bind_guide": "Bind Guide from Hand",
+  "gui.passive_skill_tree_integrations.unbind_guide": "Unbind Player Guide",
+  "gui.passive_skill_tree_integrations.unbind_datapack_guide": "Datapack Guide (RO)",
+  "message.passive_skill_tree_integrations.bind.no_item": "§cYou must hold an item with NBT in your hand!",
+  "message.passive_skill_tree_integrations.bind.no_tag": "§cThe held item has no NBT data!",
+  "message.passive_skill_tree_integrations.bind.success": "§aGuide successfully bound to this skill!",
+  "message.passive_skill_tree_integrations.bind.removed": "§eGuide unbound from this skill.",
+  "message.passive_skill_tree_integrations.bind.datapack_readonly": "§cThis guide is from a datapack and cannot be removed."
 }

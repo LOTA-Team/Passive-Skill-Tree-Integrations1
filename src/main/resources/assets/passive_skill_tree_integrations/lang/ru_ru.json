@@ -6,5 +6,13 @@
   "event_listener.passive_skill_tree_integrations.epic_basic_attack": "При обычной атаке, %s",
   "event_listener.passive_skill_tree_integrations.epic_critical_roll": "При проверке шанса критического удара Epic Fight, %s",
   "event_listener.passive_skill_tree_integrations.epic_critical_hit": "При срабатывании критического удара Epic Fight, %s",
-  "tooltip.passive_skill_tree_integrations.skill_guide_hint": "Удерживайте Shift для просмотра гайда"
+  "tooltip.passive_skill_tree_integrations.skill_guide_hint": "Удерживайте Shift для просмотра гайда",
+  "gui.passive_skill_tree_integrations.bind_guide": "Привязать книгу из руки",
+  "gui.passive_skill_tree_integrations.unbind_guide": "Отвязать книгу игрока",
+  "gui.passive_skill_tree_integrations.unbind_datapack_guide": "Гайд из датапака (только чтение)",
+  "message.passive_skill_tree_integrations.bind.no_item": "§cВы должны держать предмет с NBT в руке!",
+  "message.passive_skill_tree_integrations.bind.no_tag": "§cУ предмета в руке нет NBT данных!",
+  "message.passive_skill_tree_integrations.bind.success": "§aГайд успешно привязан к этому навыку!",
+  "message.passive_skill_tree_integrations.bind.removed": "§eГайд отвязан от этого навыка.",
+  "message.passive_skill_tree_integrations.bind.datapack_readonly": "§cЭтот гайд из датапака и не может быть удалён."
 }
