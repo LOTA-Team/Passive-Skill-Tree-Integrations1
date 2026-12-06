@@ -25,4 +25,10 @@ public class EFSTEventListeners {
     
     public static final RegistryObject<SkillEventListener.Serializer> EPIC_BASIC_ATTACK =
         REGISTRY.register("epic_basic_attack", EpicBasicAttackEventListener.Serializer::new);
+
+    public static final RegistryObject<SkillEventListener.Serializer> EPIC_CRITICAL_HIT =
+        REGISTRY.register("epic_critical_hit", EpicCriticalHitEventListener.Serializer::new);
+
+    public static final RegistryObject<SkillEventListener.Serializer> EPIC_CRITICAL_ROLL =
+        REGISTRY.register("epic_critical_roll", EpicCriticalRollEventListener.Serializer::new);
 }

@@ -1,8 +1,10 @@
 package com.lota.passiveskilltreeintegrations;
 
+import com.lota.passiveskilltreeintegrations.handler.LotaCritEventHandler;
 import com.lota.passiveskilltreeintegrations.init.EFSTEventListeners;
 import com.lota.passiveskilltreeintegrations.network.NetworkHandler;
 import com.mojang.logging.LogUtils;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -17,6 +19,7 @@ public class PassiveSkillTreeIntegrationsMod {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
         EFSTEventListeners.REGISTRY.register(modEventBus);
         modEventBus.addListener(NetworkHandler::register);
+        MinecraftForge.EVENT_BUS.register(new LotaCritEventHandler());
         LOGGER.info("Passive Skill Tree Integrations initialized");
     }
 }
