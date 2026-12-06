@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "com.lota.lotaguidepstcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "lotaguide_pst_compat.refmap.json",
+  "mixins": [],
+  "client": [
+    "SkillButtonMixin",
+    "SkillTreeWidgetsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
